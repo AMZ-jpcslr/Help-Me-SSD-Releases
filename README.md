@@ -21,6 +21,21 @@
 >
 > The app is not code-signed yet (signing needs a paid certificate), so Windows SmartScreen stops it once. This does not mean a virus was found. Click "**More info**", then "**Run anyway**". Only download the app from this page.
 
+<p align="center">
+  <img src="images/ranking.jpg" width="640" alt="ゲーム・ソフトの容量ランキング / Games ranked by size">
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/planner.jpg" alt="新作を入れるには？ / Make room for a new game"></td>
+    <td width="50%"><img src="images/move.jpg" alt="別のドライブへ移動 / Move to another drive"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/compress.jpg" alt="消さずに圧縮 / Compress without deleting"></td>
+    <td width="50%"><img src="images/guide.jpg" alt="画面上のチュートリアル / On-screen tutorial"></td>
+  </tr>
+</table>
+
 ---
 
 ## 日本語
