@@ -22,6 +22,7 @@ Copyright © 2026 AMZ-jpcslr. All rights reserved.
 - 本アプリがインターネットに接続するのは次のときだけです。
   - 更新の確認とダウンロード（GitHub の配布ページ。設定でオフにできます）
   - 「新作を入れるには？」で「Steam で調べる」を使ったとき（入力したゲーム名または URL と国コードを Steam ストアに送り、ゲームの容量を調べます）
+  - 設定で「今すぐ回線速度を測る」を押したとき（Cloudflare の速度測定用サーバー speed.cloudflare.com から最大 100 MB ほどのデータをダウンロードします。こちらから送る情報はありません）
 - 設定・ログ・圧縮の記録は、お使いの PC の中（`%AppData%\HelpMeSSD`、`%LocalAppData%\HelpMeSSD`）にだけ保存されます。
 
 ### 第三者のソフトウェア
@@ -48,8 +49,9 @@ Copyright © 2026 AMZ-jpcslr. All rights reserved.
 
 - The app does not collect or send usage data or information about your files.
 - The app connects to the internet only:
-  - to check for and download updates from GitHub (can be turned off in Settings), and
-  - when you use "Look up on Steam" in "Make room for a new game" (the game name or URL you typed and your country code are sent to the Steam Store to get the game's size).
+  - to check for and download updates from GitHub (can be turned off in Settings),
+  - when you use "Look up on Steam" in "Make room for a new game" (the game name or URL you typed and your country code are sent to the Steam Store to get the game's size), and
+  - when you press "Measure line speed now" in Settings (up to about 100 MB of test data is downloaded from Cloudflare's speed test server, speed.cloudflare.com; nothing is sent from your PC).
 - Settings, logs and compression records are stored only on your PC (`%AppData%\HelpMeSSD`, `%LocalAppData%\HelpMeSSD`).
 
 ### Third-party software
