@@ -6,6 +6,21 @@
 
 ### ⬇ [最新版をダウンロード / Download the latest version](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest)
 
+> [!IMPORTANT]
+> **初回起動時に「Windows によって PC が保護されました」と表示されます**
+>
+> Help Me SSD はまだコード署名（有料の電子証明書）をしていないため、Windows の SmartScreen がいったん起動を止めます。ウイルスが見つかったという意味ではありません。
+>
+> 1. 青い画面の「**詳細情報**」をクリック
+> 2. 表示された「**実行**」をクリック
+>
+> 配布はこのページの Releases だけです。ほかのサイトで配られているものは実行しないでください。
+
+> [!IMPORTANT]
+> **Windows will show "Windows protected your PC" the first time you run it**
+>
+> The app is not code-signed yet (signing needs a paid certificate), so Windows SmartScreen stops it once. This does not mean a virus was found. Click "**More info**", then "**Run anyway**". Only download the app from this page.
+
 ---
 
 ## 日本語
@@ -27,7 +42,7 @@
 1. [Releases](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest) の「Assets」から **`HelpMeSSD-win-Setup.exe`** をダウンロードします。
 2. ダウンロードしたファイルを実行します。
 3. 「**Windows によって PC が保護されました**」と表示されたら、「**詳細情報**」→「**実行**」を選びます。
-   （まだコード署名をしていないために表示される警告です）
+   （まだコード署名をしていないために表示される警告です。ページ上部の説明もご覧ください）
 4. インストールが終わると Help Me SSD が通常の権限で起動します。高速スキャンや、管理者権限が要る場所の削除・移動をするときだけ、ユーザー アカウント制御（UAC）の確認が出ます。
 
 インストールせずに使いたい場合は `HelpMeSSD-win-Portable.zip` を展開して `HelpMeSSD.exe` を実行します（この場合、自動更新は使えません）。
