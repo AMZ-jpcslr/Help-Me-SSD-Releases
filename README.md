@@ -4,7 +4,13 @@
 
 [日本語](#日本語) · [English](#english)
 
-### ⬇ [最新版をダウンロード / Download the latest version](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest)
+<p align="center">
+  <a href="https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi"><img src="images/download-button.svg" width="420" alt="ダウンロード / Download (Windows 10 / 11)"></a>
+</p>
+
+### ⬇ [Help Me SSD をダウンロード（HelpMeSSD-win-Setup.msi）/ Download](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi)
+
+クリックすると最新版のインストーラーがすぐにダウンロードされます。選ぶファイルはこれ 1 つだけです。 / This link downloads the latest installer directly. It is the only file you need.
 
 > [!IMPORTANT]
 > **初回起動時に「Windows によって PC が保護されました」と表示されます**
@@ -54,13 +60,15 @@
 
 ### インストール方法
 
-1. [Releases](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest) の「Assets」から **`HelpMeSSD-win-Setup.exe`** をダウンロードします。
+1. ページ上部の「**ダウンロード**」ボタンを押します（最新版の **`HelpMeSSD-win-Setup.msi`** がそのままダウンロードされます）。
 2. ダウンロードしたファイルを実行します。
 3. 「**Windows によって PC が保護されました**」と表示されたら、「**詳細情報**」→「**実行**」を選びます。
    （まだコード署名をしていないために表示される警告です。ページ上部の説明もご覧ください）
-4. インストールが終わると Help Me SSD が通常の権限で起動します。高速スキャンや、管理者権限が要る場所の削除・移動をするときだけ、ユーザー アカウント制御（UAC）の確認が出ます。
+4. セットアップの画面で、インストール先・アンインストール方法・利用条件を確認して進めます（ほかのソフトや広告は入りません）。
+5. インストールが終わったら、スタート メニューかデスクトップの「Help Me SSD」から起動します。アプリは通常の権限で動きます。高速スキャンや、管理者権限が要る場所の削除・移動をするときだけ、ユーザー アカウント制御（UAC）の確認が出ます。
 
-インストールせずに使いたい場合は `HelpMeSSD-win-Portable.zip` を展開して `HelpMeSSD.exe` を実行します（この場合、自動更新は使えません）。
+確認画面なしですぐ入れたい場合は [`HelpMeSSD-win-Setup.exe`](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.exe) も使えます（入る場所と自動更新は同じです）。
+インストールせずに使いたい場合は [`HelpMeSSD-win-Portable.zip`](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Portable.zip) を展開して `HelpMeSSD.exe` を実行します（この場合、自動更新は使えません）。
 
 ### アップデート
 
@@ -94,9 +102,12 @@ Windows の「設定」→「アプリ」→「インストールされている
 
 ### リリースのファイルについて
 
+Releases のページから直接ダウンロードする場合は、「Assets」の中の `HelpMeSSD-win-Setup.msi` を選んでください。ほかのファイルは自動更新用なので、ダウンロードする必要はありません。
+
 | ファイル | 説明 |
 | --- | --- |
-| `HelpMeSSD-win-Setup.exe` | インストーラー（**通常はこれをダウンロード**） |
+| `HelpMeSSD-win-Setup.msi` | インストーラー（**通常はこれをダウンロード**）。確認画面つき |
+| `HelpMeSSD-win-Setup.exe` | 確認画面なしですぐ入るインストーラー（入る場所・自動更新は同じ） |
 | `HelpMeSSD-win-Portable.zip` | インストール不要版（自動更新なし） |
 | `*.nupkg` / `RELEASES` / `releases.win.json` | 自動更新用のファイル（ダウンロード不要） |
 
@@ -130,12 +141,13 @@ Windows の「設定」→「アプリ」→「インストールされている
 
 ### Install
 
-1. Download **`HelpMeSSD-win-Setup.exe`** from the "Assets" section of the [latest release](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest).
+1. Click the "**Download**" button at the top of this page (it downloads the latest **`HelpMeSSD-win-Setup.msi`** directly).
 2. Run it.
 3. If you see "**Windows protected your PC**", click "**More info**" → "**Run anyway**". (The app is not code-signed yet.)
-4. Help Me SSD starts with normal rights after installation. It asks via User Account Control only for fast scans and for changes that need administrator rights.
+4. The setup screens show where the app is installed, how to uninstall it, and the terms of use. No other software or ads are installed.
+5. Start Help Me SSD from the Start menu or the desktop shortcut. It runs with normal rights. It asks via User Account Control only for fast scans and for changes that need administrator rights.
 
-For a version without installation, extract `HelpMeSSD-win-Portable.zip` and run `HelpMeSSD.exe` (no automatic updates).
+For a version without installation, extract [`HelpMeSSD-win-Portable.zip`](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Portable.zip) and run `HelpMeSSD.exe` (no automatic updates).
 
 ### Updates and uninstall
 
