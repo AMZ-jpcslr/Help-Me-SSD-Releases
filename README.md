@@ -90,7 +90,7 @@ Windows の「設定」→「アプリ」→「インストールされている
 - 削除はごみ箱への移動か、各ランチャー・ソフト自身のアンインストーラーで行います。
 - 別ドライブへの移動は「コピー → 中身の照合 → 元を削除」の順で行い、失敗したら元に戻します。
 - Windows やドライブのルートなど、重要なフォルダーは削除・移動できないようにしています。
-- 利用状況やファイルの情報を集めたり送ったりはしません。インターネットに接続するのは、更新の確認（このリポジトリの Releases）と、「新作を入れるには？」で「Steam で調べる」を使ったとき（入力したゲーム名を Steam ストアに送って容量を調べます）だけです。
+- 利用状況やファイルの情報を集めたり送ったりはしません。インターネットに接続するのは、更新の確認（このリポジトリの Releases）、「新作を入れるには？」で「Steam で調べる」を使ったとき（入力したゲーム名を Steam ストアに送って容量を調べます）、設定で「今すぐ回線速度を測る」を押したとき（Cloudflare の速度測定用サーバーから最大 100 MB ほどダウンロードします。送る情報はありません）だけです。
 
 ### ファイルの場所
 
@@ -165,7 +165,7 @@ The installed version checks for updates at startup (can be turned off in Settin
 
 ### Safety
 
-Every delete or move asks for confirmation first (Cancel is the default). Deletions go to the Recycle Bin or are handed to each launcher's own uninstaller. Moves copy, verify, then delete the original, and roll back on failure. System folders and drive roots are protected. The app does not collect usage data. It connects to the internet only to check this repository's Releases for updates, and when you use "Look up on Steam" (the game name you typed is sent to the Steam Store to get its size).
+Every delete or move asks for confirmation first (Cancel is the default). Deletions go to the Recycle Bin or are handed to each launcher's own uninstaller. Moves copy, verify, then delete the original, and roll back on failure. System folders and drive roots are protected. The app does not collect usage data. It connects to the internet only to check this repository's Releases for updates, when you use "Look up on Steam" (the game name you typed is sent to the Steam Store to get its size), and when you press "Measure line speed now" in Settings (up to about 100 MB of test data is downloaded from Cloudflare's speed test server; nothing is sent).
 
 ### Terms and disclaimer
 
