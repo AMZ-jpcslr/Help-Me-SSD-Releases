@@ -1,0 +1,32 @@
+name: 機能の要望 / Feature request
+description: 新しい機能や改善のアイデア / Suggest a new feature or an improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        アイデアをありがとうございます。同じ要望がないか、先に検索してください。日本語・英語のどちらでも構いません。
+        Thanks for the idea! Please search existing issues first. Japanese or English is fine.
+  - type: textarea
+    id: problem
+    attributes:
+      label: 困っていること / What problem are you trying to solve?
+      description: どんな場面で、何に困っていますか。 / When does it happen, and what gets in your way?
+      placeholder: "例: 新しいゲームを入れるたびに、どのゲームを消すか毎回迷う / e.g. Every time I install a new game, I can't decide what to remove."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: こうなってほしい / What would you like to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: いまの回避方法・ほかの案 / Workarounds or alternatives
+  - type: input
+    id: launchers
+    attributes:
+      label: 関係するゲーム・ランチャー / Related games or launchers
+      placeholder: Steam, Epic Games, Battle.net, ...

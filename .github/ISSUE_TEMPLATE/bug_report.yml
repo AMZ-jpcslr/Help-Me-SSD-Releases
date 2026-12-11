@@ -1,0 +1,73 @@
+name: 不具合の報告 / Bug report
+description: アプリが正しく動かないときはこちら / Report something that does not work
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        報告ありがとうございます。同じ内容の Issue がないか、先に検索してください。日本語・英語のどちらでも構いません。
+        Thanks for reporting! Please search existing issues first. Japanese or English is fine.
+
+        **セキュリティの問題は、ここではなく [SECURITY.md](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/blob/main/SECURITY.md) の方法で報告してください。**
+        **Report security issues privately as described in [SECURITY.md](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/blob/main/SECURITY.md), not here.**
+  - type: input
+    id: version
+    attributes:
+      label: アプリのバージョン / App version
+      description: 設定画面の下に「Help Me SSD 0.x.x」と表示されます。 / Shown at the bottom of Settings as "Help Me SSD 0.x.x".
+      placeholder: "0.8.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: インストール方法 / How did you install it?
+      options:
+        - HelpMeSSD-win-Setup.msi
+        - HelpMeSSD-win-Setup.exe
+        - HelpMeSSD-win-Portable.zip
+        - わからない / Not sure
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows のバージョン / Windows version
+      description: "`Win + R` → `winver` で確認できます。 / Press `Win + R` and run `winver`."
+      placeholder: "Windows 11 24H2 (26100.xxxx)"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 何が起きましたか / What happened?
+      description: エラーメッセージがあればそのまま貼り付けてください。スクリーンショットも歓迎です。 / Paste any error message as is. Screenshots are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順 / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動作 / What did you expect?
+  - type: textarea
+    id: logs
+    attributes:
+      label: ログ / Logs
+      description: |
+        `%LocalAppData%\HelpMeSSD\logs` の `app.log`（落ちた場合は `crash-*.log` も）を添付するか、関係する部分を貼り付けてください。設定画面の「ログのフォルダーを開く」からも開けます。
+        ログにはフォルダーのパス（ユーザー名を含むことがあります）が書かれています。気になる部分は `***` などに置き換えてください。
+        Attach `app.log` (and any `crash-*.log`) from `%LocalAppData%\HelpMeSSD\logs`, or paste the relevant part. Settings → "Open log folder" opens it.
+        Logs contain folder paths, which may include your Windows user name. Replace anything you don't want to share with `***`.
+      render: text
+  - type: textarea
+    id: environment
+    attributes:
+      label: その他の環境 / Other details
+      description: 関係するゲームやランチャー、ドライブの種類（NVMe / SATA SSD / HDD）、セキュリティソフトなど。 / Related games or launchers, drive types (NVMe / SATA SSD / HDD), antivirus, etc.

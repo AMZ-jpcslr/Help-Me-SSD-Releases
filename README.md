@@ -121,6 +121,10 @@ Releases のページから直接ダウンロードする場合は、「Assets�
 
 [Issues](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/issues) からお知らせください。不具合の場合は、Windows のバージョンと、ログのフォルダーにあるファイルを添えていただけると調査がスムーズです。
 
+- 報告の書き方: [CONTRIBUTING.md](CONTRIBUTING.md)
+- セキュリティの問題（脆弱性）は公開の Issue ではなく [SECURITY.md](SECURITY.md) の方法で報告してください。
+- [行動規範](CODE_OF_CONDUCT.md)（[日本語訳](docs/CODE_OF_CONDUCT.ja.md)）
+
 ---
 
 ## English
@@ -169,4 +173,4 @@ Free to use; please do not redistribute or distribute modified versions. The app
 
 ### Feedback
 
-Please report bugs and requests in [Issues](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/issues). For bugs, your Windows version and the files in the log folder (`%LocalAppData%\HelpMeSSD\logs`) help a lot.
+Please report bugs and requests in [Issues](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/issues). For bugs, your Windows version and the files in the log folder (`%LocalAppData%\HelpMeSSD\logs`) help a lot. See [CONTRIBUTING.md](CONTRIBUTING.md) for details. Report security vulnerabilities privately as described in [SECURITY.md](SECURITY.md), not in public issues. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).

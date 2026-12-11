@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: セキュリティの問題 / Security issue
+    url: https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/security/policy
+    about: 脆弱性は公開せず、こちらの方法で報告してください。 / Please report vulnerabilities privately.
+  - name: 使い方・インストール方法 / How to install and use
+    url: https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases#readme
+    about: SmartScreen の警告やインストール手順は README をご覧ください。 / See the README for the SmartScreen warning and install steps.
