@@ -1,115 +1,135 @@
 # Help Me SSD
 
-**どのゲーム・ソフトが SSD を圧迫しているかを数秒で把握し、その場で整理できる Windows 向けアプリです。**
+[English](#english) · [v0.9.0 の新機能](#v090-の新機能) · [インストール](#インストール) · [更新履歴](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases)
 
-[日本語](#日本語) · [English](#english)
+**次のゲーム、今の空き容量で入る？**
 
-<p align="center">
-  <a href="https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi"><img src="images/download-button.svg" width="420" alt="ダウンロード / Download (Windows 10 / 11)"></a>
-</p>
-
-### ⬇ [Help Me SSD をダウンロード（HelpMeSSD-win-Setup.msi）/ Download](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi)
-
-クリックすると最新版のインストーラーがすぐにダウンロードされます。選ぶファイルはこれ 1 つだけです。 / This link downloads the latest installer directly. It is the only file you need.
-
-> [!IMPORTANT]
-> **初回起動時に「Windows によって PC が保護されました」と表示されます**
->
-> Help Me SSD はまだコード署名（有料の電子証明書）をしていないため、Windows の SmartScreen がいったん起動を止めます。ウイルスが見つかったという意味ではありません。
->
-> 1. 青い画面の「**詳細情報**」をクリック
-> 2. 表示された「**実行**」をクリック
->
-> 配布はこのページの Releases だけです。ほかのサイトで配られているものは実行しないでください。
-
-> [!IMPORTANT]
-> **Windows will show "Windows protected your PC" the first time you run it**
->
-> The app is not code-signed yet (signing needs a paid certificate), so Windows SmartScreen stops it once. This does not mean a virus was found. Click "**More info**", then "**Run anyway**". Only download the app from this page.
+Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量順に表示する無料の Windows アプリです。新作のインストールや Steam の更新に **あと何 GB 必要か**、**どのゲームを移せば足りるか** がわかります。
 
 <p align="center">
-  <img src="images/ranking.jpg" width="640" alt="ゲーム・ソフトの容量ランキング / Games ranked by size">
+  <a href="https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi"><img src="images/download-button.svg" width="420" alt="無料ダウンロード / Download for Windows 10 and 11 (x64, MSI)"></a><br>
+  <a href="https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi"><strong>Windows 10 / 11（x64）用の最新版をダウンロード</strong></a> · <a href="#インストール">初回起動時の警告について（未署名）</a>
 </p>
+
+![容量順に並んだゲーム、前回からの空き容量の変化、最近遊んだゲームと「プレイ」ボタン](images/home-v090.png)
+
+*画面はサンプルデータを使った表示例です。 / Screenshots use sample data.*
+
+## 新作を入れる前に、空き容量を見積もる
+
+たとえば、**100 GB の新作を入れたいのに、空きは 60 GB**。そんなときは、次の手順で整理の候補を探せます。
+
+1. ゲームの一覧が表示されたら、**「ツール」→「新作を入れるには？」** で必要な容量を入力します。わからなければ Steam ストアで検索できます。
+2. **インストール先のドライブを選びます。** 不足分と、移動やアンインストールの候補が表示されます。最近遊んだゲームは自動選択されません。
+3. **移動だけで空きが足りるか**を確認します。候補を見るだけでゲームが移動・削除されることはありません。
+
+<details>
+<summary>片付けプラン・ドライブ移動・圧縮の画面を見る</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="images/planner.jpg" alt="新作を入れるには？ / Make room for a new game"></td>
-    <td width="50%"><img src="images/move.jpg" alt="別のドライブへ移動 / Move to another drive"></td>
+    <td width="50%"><img src="images/planner.jpg" alt="新作のために空きを作るプラン"></td>
+    <td width="50%"><img src="images/move.jpg" alt="別のドライブにゲームを移動する画面"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/compress.jpg" alt="消さずに圧縮 / Compress without deleting"></td>
-    <td width="50%"><img src="images/guide.jpg" alt="画面上のチュートリアル / On-screen tutorial"></td>
+    <td width="50%"><img src="images/compress.jpg" alt="ゲームを圧縮する前の確認画面"></td>
+    <td width="50%"><img src="images/guide.jpg" alt="操作ガイド"></td>
   </tr>
 </table>
 
----
+</details>
 
-## 日本語
+## v0.9.0 の新機能
 
-### できること
+### 空き容量が減ったとき、何が変わった？
 
-- **数秒でドライブ全体を集計** … NTFS の MFT（マスターファイルテーブル）を直接読むので、Windows 標準の画面より大幅に速く、正確なフォルダーサイズがわかります（高速スキャンには管理者権限を使うため、初回に UAC の確認が出ます。許可しなくても通常の方法で集計できます）。
-- **ゲーム・ソフトを自動で見つける** … Steam / Epic Games / Xbox (PC Game Pass) / Battle.net / EA app / Ubisoft Connect / GOG と、Windows に登録されたソフトを検出。独自ランチャーのゲームも、フォルダーの中身から見つけます。
-- **実際に使っている容量で並べる** … 申告値ではなく実測のサイズで、容量の大きい順に表示します。Steam のワークショップやシェーダーキャッシュも合算します。
-- **片付け候補順・遊んでいない順に並べ替え** … 最後に起動した日を推定し、「大きくて使っていない」ものを見つけやすくします。
-- **新作を入れるには？** … 入れたいゲームの容量（Steam ストアから調べることもできます）から、何を片付ければ入るかを提案します。
-- **その場で整理** … アンインストール、別ドライブへの移動、Steam の削除残りフォルダーの掃除ができます。
-- **消さずに小さく（透過圧縮）** … Windows の透過圧縮で、ゲームをそのまま起動できる形で小さくします。いつでも元に戻せます。アンチチートを使うゲームは対象外です。
-- **掃除** … シェーダーキャッシュ、ログ、クラッシュダンプなど、消しても再作成されるファイルをまとめて削除します。
-- **フォルダー / 大きいファイルの一覧**、**ダークモード**、**日本語 / English**、**自動更新**
+ホームの **「前回からの変化」** を開くと、ドライブごとの空きの増減と、直近 2 回の計測でサイズが変わったゲームを最大 5 本確認できます。初回は比較の基準を記録します。
 
-### インストール方法
+次回からは起動直後に前回の一覧が表示されます。容量を測り直すには **F5** を押します。
 
-1. ページ上部の「**ダウンロード**」ボタンを押します（最新版の **`HelpMeSSD-win-Setup.msi`** がそのままダウンロードされます）。
-2. ダウンロードしたファイルを実行します。
-3. 「**Windows によって PC が保護されました**」と表示されたら、「**詳細情報**」→「**実行**」を選びます。
-   （まだコード署名をしていないために表示される警告です。ページ上部の説明もご覧ください）
-4. セットアップの画面で、インストール先・アンインストール方法・利用条件を確認して進めます（ほかのソフトや広告は入りません）。
-5. インストールが終わったら、スタート メニューかデスクトップの「Help Me SSD」から起動します。アプリは通常の権限で動きます。高速スキャンや、管理者権限が要る場所の削除・移動をするときだけ、ユーザー アカウント制御（UAC）の確認が出ます。
+### 最近遊んだゲームをもう一度プレイ
 
-確認画面なしですぐ入れたい場合は [`HelpMeSSD-win-Setup.exe`](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.exe) も使えます（入る場所と自動更新は同じです）。
-インストールせずに使いたい場合は [`HelpMeSSD-win-Portable.zip`](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Portable.zip) を展開して `HelpMeSSD.exe` を実行します（この場合、自動更新は使えません）。
+**「最近遊んだゲーム」** から 1 本選んで **「▶ プレイ」** を押すと、対応するランチャーや Windows を通じて起動できます。
 
-### アップデート
+### Steam の更新に空きは足りる？
 
-インストーラー版は、起動時に新しいバージョンを自動で確認します。新しいバージョンがあるとお知らせ欄に「更新して再起動」が表示されます（設定でオフにできます）。
+**「ツール」→「Steam 更新センター」** で、更新待ちのゲームとドライブごとの不足分を確認できます。下の例では C ドライブに **20.01 GB** 足りません。そこで、125 日間遊んでいない **25.94 GB** のゲームが整理候補に挙がっています。
 
-### アンインストール
+<p align="center">
+  <img src="images/steam-updates-v090.png" width="753" alt="Steam 更新センター。C ドライブの不足分と整理候補を同じ画面で確認できます">
+</p>
 
-Windows の「設定」→「アプリ」→「インストールされているアプリ」で「Help Me SSD」を選んでアンインストールします。
+- **「空き容量を確保する」** で、更新対象のゲームを除いた片付けプランを開けます。
+- 空き容量の判定にはダウンロードと展開の残量に加え、2 GB の余裕を見込みます。時間の目安はダウンロード分のみです。
+- **「お気に入り通知」** でゲームを選び、**「設定」→「全般」→「空き容量の通知」** をオンにすると、常駐中にそのゲームの更新待ちをお知らせします。
 
-### 動作環境
+### 1 GB あたり、いちばん長く遊んだゲームは？
 
-- Windows 10 (バージョン 1809) 以降 / Windows 11（64 ビット）
-- .NET のインストールは不要（アプリに同梱しています）
-- 管理者権限: 必要なときだけ使います（ドライブの高速スキャン、Program Files の中の削除・移動・圧縮など）
+4 GB のゲームを 20 時間遊んだら、1 GB あたり **5 時間**。**「ゲーム・ソフト」→「シェア画像」** で、容量順のほかに Steam のプレイ時間を容量で割ったランキングを作れます。
 
-### 安全について
+<p align="center">
+  <img src="images/playtime-v090.png" width="720" alt="Steam のゲームを 1 GB あたりのプレイ時間で並べた TOP 5 の画像例">
+</p>
 
-- 削除や移動の前には必ず確認画面が出ます（既定のボタンは「キャンセル」）。
-- 削除はごみ箱への移動か、各ランチャー・ソフト自身のアンインストーラーで行います。
-- 別ドライブへの移動は「コピー → 中身の照合 → 元を削除」の順で行い、失敗したら元に戻します。
-- Windows やドライブのルートなど、重要なフォルダーは削除・移動できないようにしています。
-- 利用状況やファイルの情報を集めたり送ったりはしません。インターネットに接続するのは、更新の確認（このリポジトリの Releases）、「新作を入れるには？」で「Steam で調べる」を使ったとき（入力したゲーム名を Steam ストアに送って容量を調べます）、設定で「今すぐ回線速度を測る」を押したとき（Cloudflare の速度測定用サーバーから最大 100 MB ほどダウンロードします。送る情報はありません）だけです。
+上位 3 件・5 件・10 件から選び、PNG に保存するか、クリップボードにコピーできます。**「名前と画像を隠す」** を選ぶと、タイトルとカバーを伏せたまま、容量やプレイ時間を共有できます。アプリから自動で投稿されることはありません。
 
-### ファイルの場所
+[v0.9.0 のリリースノート](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/tag/v0.9.0)
 
-| 内容 | 場所 |
+## 対応ゲームと整理機能
+
+- **ランチャーをまたいで一覧表示**　Steam、Epic Games、Xbox（PC Game Pass）、Battle.net、EA app、Ubisoft Connect、GOG、独自ランチャーのゲームや Windows の登録アプリを検出します。「▶ プレイ」は Steam、Epic Games、Xbox の対応タイトルで使えます。
+- **実際に使う容量を確認**　Steam ワークショップのコンテンツやシェーダーキャッシュも含めて計測します。容量順のほか、片付け候補順や遊んでいない順に並べ替えられます。フォルダーや大きいファイルも探せます。
+- **ゲームを残して整理**　別ドライブへの移動や、元に戻せる Windows の透過圧縮に対応しています。アンチチートを使用するゲームは圧縮対象から外れます。
+- **不要なものを整理**　アンインストール、Steam の削除後に残ったフォルダー、キャッシュ、ログ、クラッシュダンプの掃除ができます。
+
+## インストール
+
+**Windows 10 バージョン 1809 以降 / Windows 11（x64）** に対応しています。.NET は同梱しています。画面は日本語と英語に切り替えられます。
+
+1. [最新版の HelpMeSSD-win-Setup.msi](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi) をダウンロードします。通常はこの 1 ファイルだけで十分です。
+2. MSI を開き、インストール先と利用条件を確認してセットアップを進めます。
+3. スタートメニューまたはデスクトップから **Help Me SSD** を起動します。高速スキャンに必要な管理者権限を許可しなくても、通常の方法で計測できます。
+
+> [!IMPORTANT]
+> **Windows の警告が表示されたら**
+>
+> 現在の配布版にはコード署名がないため、SmartScreen が「Windows によって PC が保護されました」と表示する場合があります。ダウンロード元が[公式の Releases](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases) であることを確認してください。入手元やファイルに不安がある場合は実行を中止してください。
+
+<details>
+<summary>EXE 版・ポータブル版・更新・アンインストール</summary>
+
+- [Setup.exe](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.exe) はセットアップの確認画面を省略します。インストール先と更新方法は MSI 版と同じです。
+- [Portable.zip](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Portable.zip) はインストール不要です。すべて展開し、展開先の直下にある **`Help Me SSD.exe`** を開きます。
+- インストーラー版は起動時に更新を確認します。お知らせから **「更新して再起動」** を選ぶと更新できます。自動確認は設定でオフにできます。`*.nupkg`、`RELEASES`、`releases.win.json` は更新用なので手動で取得する必要はありません。
+- アンインストールするには Windows の **「設定」→「アプリ」** で Help Me SSD を選びます。
+
+</details>
+
+## 安全性とプライバシー
+
+- 移動や削除の前に確認画面が表示されます。別ドライブへの移動では、コピーした内容を照合してから元のデータを削除します。大切なデータは事前にバックアップしてください。
+- 通常の操作は標準権限で行えます。NTFS の高速スキャンや保護された場所の操作では、管理者権限を求められる場合があります。
+- 利用状況やファイルの一覧を開発者に送信しません。Steam 更新センターはこの PC にある Steam の記録を読み取ります。
+- アプリの更新確認と取得には GitHub を使用します。Steam ストアで容量を調べるときは入力したゲーム名を Steam に送信します。設定から回線速度の測定を実行すると、Cloudflare から最大約 100 MB のテストデータを取得します。
+
+<details>
+<summary>初回の計測とデータの保存先</summary>
+
+自動計測が有効な場合、初回と前回の計測から 24 時間以上経った起動時に容量を測ります。Windows が全画面表示やプレゼンテーションを検出している間は自動計測を延期します。計測前の新しいゲームなどは、申告サイズまたは「不明」と表示されることがあります。
+
+| 内容 | 保存先 |
 | --- | --- |
-| アプリ本体 | `%LocalAppData%\HelpMeSSD` |
+| インストールしたアプリ | `%LocalAppData%\HelpMeSSD` |
 | 設定 | `%AppData%\HelpMeSSD\settings.json` |
-| ログ | `%LocalAppData%\HelpMeSSD\logs`（設定画面の「ログのフォルダーを開く」からも開けます） |
+| ログ | `%LocalAppData%\HelpMeSSD\logs` |
 
-### リリースのファイルについて
+</details>
 
-Releases のページから直接ダウンロードする場合は、「Assets」の中の `HelpMeSSD-win-Setup.msi` を選んでください。ほかのファイルは自動更新用なので、ダウンロードする必要はありません。
+## 不具合の報告・要望
 
-| ファイル | 説明 |
-| --- | --- |
-| `HelpMeSSD-win-Setup.msi` | インストーラー（**通常はこれをダウンロード**）。確認画面つき |
-| `HelpMeSSD-win-Setup.exe` | 確認画面なしですぐ入るインストーラー（入る場所・自動更新は同じ） |
-| `HelpMeSSD-win-Portable.zip` | インストール不要版（自動更新なし） |
-| `*.nupkg` / `RELEASES` / `releases.win.json` | 自動更新用のファイル（ダウンロード不要） |
+[書き方の案内](CONTRIBUTING.md)を確認し、[Issues](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/issues) でお知らせください。不具合の報告には Windows とアプリのバージョン、再現手順を添えてください。ログや画像を公開する前に、ユーザー名や個人情報を伏せてください。セキュリティ上の問題は公開せず、[SECURITY.md](SECURITY.md) の手順でご報告ください。
+
+[行動規範](CODE_OF_CONDUCT.md)（[日本語訳](docs/CODE_OF_CONDUCT.ja.md)）
 
 ### 利用条件・免責
 
@@ -117,60 +137,65 @@ Releases のページから直接ダウンロードする場合は、「Assets�
 
 本アプリは、Valve（Steam）、Epic Games、Microsoft などのゲーム会社・ランチャー提供元とは関係ありません。
 
-### 不具合の報告・要望
-
-[Issues](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/issues) からお知らせください。不具合の場合は、Windows のバージョンと、ログのフォルダーにあるファイルを添えていただけると調査がスムーズです。
-
-- 報告の書き方: [CONTRIBUTING.md](CONTRIBUTING.md)
-- セキュリティの問題（脆弱性）は公開の Issue ではなく [SECURITY.md](SECURITY.md) の方法で報告してください。
-- [行動規範](CODE_OF_CONDUCT.md)（[日本語訳](docs/CODE_OF_CONDUCT.ja.md)）
-
 ---
 
 ## English
 
-**Help Me SSD** shows which games and apps are filling up your SSD in seconds, and lets you clean them up right away.
+**Will your next game fit?** Help Me SSD is a free Windows app for PC gamers. See which games take up the most space across launchers and find out what you could move to another drive before uninstalling anything.
 
-### Features
+**[Download for Windows 10 / 11 (x64, MSI)](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi)** · [Installation and SmartScreen](#install) · [Release notes](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases)
 
-- **Scans a whole drive in seconds** by reading the NTFS Master File Table directly, with accurate folder sizes (fast scan uses administrator rights, so Windows asks once via UAC; without it, the app falls back to a normal scan).
-- **Finds your games and apps automatically**: Steam, Epic Games, Xbox (PC Game Pass), Battle.net, EA app, Ubisoft Connect, GOG and apps registered in Windows. Games with their own launchers are found from their folder contents.
-- **Sorts by real on-disk size**, including Steam Workshop content and shader caches.
-- **Sort by cleanup candidates or by last played**, so you can free the most space first.
-- **Make room for a new game**: enter the size (or look it up on the Steam Store) and get suggestions for what to remove.
-- **Clean up in place**: uninstall, move a game to another drive, and remove leftover Steam folders.
-- **Shrink without deleting**: Windows transparent compression keeps games playable and can be undone anytime. Games with anti-cheat are skipped.
-- **Cleanup**: remove shader caches, logs, crash dumps and other files that are recreated when needed.
-- Folder browser, large-file gallery, dark mode, Japanese / English UI, and automatic updates.
+### Make room for a new game
+
+Have 60 GB free and want to install a 100 GB game? Open **Tools → Make room for a new game**. Enter the size or look it up on the Steam Store, then pick a drive. The planner shows the shortfall and suggests games to move or uninstall. It leaves recently played games out of the automatic selection. You can compare options without changing any files.
+
+### What's new in v0.9.0
+
+- **See what changed.** The [home screen](images/home-v090.png) restores your previous list at startup. Open **Since last check** to compare free space by drive and see up to five games that changed size between scans. The first scan sets a baseline. Press **F5** for fresh measurements.
+- **Jump back into a game.** Select a title under **Recently played** and click **Play**. Supported Steam, Epic Games and Xbox titles open through their launcher or Windows.
+- **Check whether Steam updates will fit.** Open **Tools → Steam update center** to see [pending updates by drive](images/steam-updates-v090.png). Space estimates include downloads, unpacking and a 2 GB buffer. Time estimates cover downloads only. **Free up space** suggests other games to move or remove, excluding those awaiting updates.
+- **Get alerts for favorites.** Choose games under **Favorite alerts** and enable **Settings → General → Low-space alerts**. The tray app will notify you when it finds pending updates for those games.
+- **Find out which games give you the most playtime per GB.** Open **Games & apps → Share image**. Rank your top 3, 5 or 10 by size or [Steam playtime per GB](images/playtime-v090.png). Save a PNG or copy it to the clipboard. **Hide names and artwork** keeps the numbers visible. Nothing is posted automatically.
+
+### Games and cleanup
+
+Help Me SSD detects games from Steam, Epic Games, Xbox (PC Game Pass), Battle.net, EA app, Ubisoft Connect, GOG and some standalone launchers, plus apps registered in Windows.
+
+- Sort by measured size, cleanup priority or estimated last use. Measurements include Steam Workshop content and shader caches.
+- Move games to another drive or try reversible Windows compression on eligible titles. Games with anti-cheat are excluded from compression.
+- Browse large files and folders, uninstall apps, and clean up leftover Steam folders, caches, logs and crash dumps.
 
 ### Install
 
-1. Click the "**Download**" button at the top of this page (it downloads the latest **`HelpMeSSD-win-Setup.msi`** directly).
-2. Run it.
-3. If you see "**Windows protected your PC**", click "**More info**" → "**Run anyway**". (The app is not code-signed yet.)
-4. The setup screens show where the app is installed, how to uninstall it, and the terms of use. No other software or ads are installed.
-5. Start Help Me SSD from the Start menu or the desktop shortcut. It runs with normal rights. It asks via User Account Control only for fast scans and for changes that need administrator rights.
+Windows 10 version 1809 or later, or Windows 11 (x64). The app includes .NET and supports English and Japanese.
 
-For a version without installation, extract [`HelpMeSSD-win-Portable.zip`](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Portable.zip) and run `HelpMeSSD.exe` (no automatic updates).
+1. Download [HelpMeSSD-win-Setup.msi](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi). This is the only file you need for the standard installation.
+2. Open the installer, review the location and terms, and follow the prompts.
+3. Open **Help Me SSD** from the Start menu or desktop. You can use a regular scan without granting administrator rights.
 
-### Updates and uninstall
+> [!IMPORTANT]
+> The current release is unsigned. If SmartScreen displays **Windows protected your PC**, check that you downloaded the file from the [official releases page](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases). If you are unsure about the file or its source, close the installer.
 
-The installed version checks for updates at startup (can be turned off in Settings) and offers "Update and restart" when a new version is available. To uninstall, go to **Settings → Apps → Installed apps** in Windows and remove "Help Me SSD".
+<details>
+<summary>Other downloads, updates and removal</summary>
 
-### Requirements
+- [Setup.exe](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.exe) skips the setup wizard and uses the same install location and update settings as the MSI.
+- For the [portable ZIP](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Portable.zip), extract the entire archive and run **`Help Me SSD.exe`** in the top-level folder.
+- The installed app checks for updates at startup. Choose **Update and restart** to install an update. You can turn off automatic checks in Settings. The app handles `*.nupkg`, `RELEASES` and `releases.win.json` for you.
+- To uninstall, select Help Me SSD under **Settings → Apps** in Windows.
 
-- Windows 10 version 1809 or later / Windows 11 (64-bit)
-- No separate .NET installation needed
-- Administrator rights only when needed (fast drive scanning, deleting / moving / compressing inside Program Files, etc.)
+</details>
 
-### Safety
+### Safety and privacy
 
-Every delete or move asks for confirmation first (Cancel is the default). Deletions go to the Recycle Bin or are handed to each launcher's own uninstaller. Moves copy, verify, then delete the original, and roll back on failure. System folders and drive roots are protected. The app does not collect usage data. It connects to the internet only to check this repository's Releases for updates, when you use "Look up on Steam" (the game name you typed is sent to the Steam Store to get its size), and when you press "Measure line speed now" in Settings (up to about 100 MB of test data is downloaded from Cloudflare's speed test server; nothing is sent).
-
-### Terms and disclaimer
-
-Free to use; please do not redistribute or distribute modified versions. The app is provided "as is" without warranty, and the author is not liable for any damage, such as lost data, games that no longer start, or re-downloads. Back up important data first. See [LICENSE.md](LICENSE.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Not affiliated with Valve (Steam), Epic Games, Microsoft or any other game company or launcher.
+- The app asks before moving or deleting files. When moving a game, it copies and verifies the data before deleting the original. Back up important files first.
+- Fast NTFS scans and changes in protected locations may require administrator rights. With automatic scanning enabled, the app measures sizes on first use and at startup after 24 hours have elapsed since the last measurement. It defers automatic scans when Windows reports a full-screen app or presentation.
+- The app does not send usage statistics or file lists to the developer. The Steam update center reads local Steam records. The app contacts GitHub for updates, sends your search term to Steam when you look up a game, and downloads up to about 100 MB from Cloudflare when you start a speed test.
 
 ### Feedback
 
-Please report bugs and requests in [Issues](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/issues). For bugs, your Windows version and the files in the log folder (`%LocalAppData%\HelpMeSSD\logs`) help a lot. See [CONTRIBUTING.md](CONTRIBUTING.md) for details. Report security vulnerabilities privately as described in [SECURITY.md](SECURITY.md), not in public issues. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) and use [Issues](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/issues) for bugs and requests. Include your Windows version, app version and steps to reproduce. Remove personal information from screenshots and logs before sharing. Logs are in `%LocalAppData%\HelpMeSSD\logs`. Report security issues privately via [SECURITY.md](SECURITY.md). Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+### Terms and disclaimer
+
+Free to use. Please do not redistribute the app or modified versions. The app is provided “as is” without warranty. The author is not liable for damage, including lost data, games that no longer start or the need to download them again. Back up important data first. See [LICENSE.md](LICENSE.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Help Me SSD is independent of Valve (Steam), Epic Games, Microsoft and other game or launcher providers.
