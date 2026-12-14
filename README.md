@@ -109,7 +109,9 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 
 - 移動や削除の前に確認画面が表示されます。別ドライブへの移動では、コピーした内容を照合してから元のデータを削除します。大切なデータは事前にバックアップしてください。
 - 通常の操作は標準権限で行えます。NTFS の高速スキャンや保護された場所の操作では、管理者権限を求められる場合があります。
-- 利用状況やファイルの一覧を開発者に送信しません。Steam 更新センターはこの PC にある Steam の記録を読み取ります。
+- ファイルの一覧やゲームの情報を開発者に送信しません。Steam 更新センターはこの PC にある Steam の記録を読み取ります。
+- v0.10.0 から、利用者数の集計のためにランダムな ID とアプリの版だけを 1 日 1 回、開発者のサーバーに送ります。ID そのものや IP アドレスは保存しません。設定 › 全般 の **「利用者数の集計に参加する」** でオフにできます（オフでも、人数を表示するための取得は行います）。
+- 「応援・ご意見」からご意見を送ったときは、書いた本文・任意の返信先・アプリと Windows の版・表示言語を開発者のサーバーに送ります。
 - アプリの更新確認と取得には GitHub を使用します。Steam ストアで容量を調べるときは入力したゲーム名を Steam に送信します。設定から回線速度の測定を実行すると、Cloudflare から最大約 100 MB のテストデータを取得します。
 
 <details>
@@ -190,7 +192,10 @@ Windows 10 version 1809 or later, or Windows 11 (x64). The app includes .NET and
 
 - The app asks before moving or deleting files. When moving a game, it copies and verifies the data before deleting the original. Back up important files first.
 - Fast NTFS scans and changes in protected locations may require administrator rights. With automatic scanning enabled, the app measures sizes on first use and at startup after 24 hours have elapsed since the last measurement. It defers automatic scans when Windows reports a full-screen app or presentation.
-- The app does not send usage statistics or file lists to the developer. The Steam update center reads local Steam records. The app contacts GitHub for updates, sends your search term to Steam when you look up a game, and downloads up to about 100 MB from Cloudflare when you start a speed test.
+- The app does not send file lists or information about your games to the developer. The Steam update center reads local Steam records.
+- Starting with v0.10.0, to count users, the app sends only a random ID and the app version to the developer's server once a day. Neither the ID itself nor your IP address is stored. Turn it off with **"Include this PC in the user count"** in Settings › General (the count is still fetched for display).
+- When you send feedback from "Support & feedback", your message, optional reply address, app and Windows versions and display language are sent to the developer's server.
+- The app contacts GitHub for updates, sends your search term to Steam when you look up a game, and downloads up to about 100 MB from Cloudflare when you start a speed test.
 
 ### Feedback
 
