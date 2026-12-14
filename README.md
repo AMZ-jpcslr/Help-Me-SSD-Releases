@@ -109,8 +109,10 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 
 - 移動や削除の前に確認画面が表示されます。別ドライブへの移動では、コピーした内容を照合してから元のデータを削除します。大切なデータは事前にバックアップしてください。
 - 通常の操作は標準権限で行えます。NTFS の高速スキャンや保護された場所の操作では、管理者権限を求められる場合があります。
-- 利用状況やファイルの一覧を開発者に送信しません。Steam 更新センターはこの PC にある Steam の記録を読み取ります。
-- アプリの更新確認と取得には GitHub を使用します。Steam ストアで容量を調べるときは入力したゲーム名を Steam に送信します。設定から回線速度の測定を実行すると、Cloudflare から最大約 100 MB のテストデータを取得します。
+- ゲームやファイルの一覧、PC 名、ユーザー名は開発者に送信しません。Steam 更新センターはこの PC にある Steam の記録を読み取ります。
+- 利用者数を数えるため、1 日 1 回ランダムな ID とアプリの版だけを送ります（設定 › 全般 でオフにできます）。ご意見は送信を押したときだけ送ります。
+- アプリの更新確認と取得には GitHub を使用します。Steam ストアで容量を調べるときは入力したゲーム名を Steam に送信します。回線速度の測定を実行すると、Cloudflare から最大約 100 MB のテストデータを取得します。
+- 詳しくは [プライバシー ポリシー](PRIVACY.md) をご覧ください。
 
 <details>
 <summary>初回の計測とデータの保存先</summary>
@@ -190,7 +192,10 @@ Windows 10 version 1809 or later, or Windows 11 (x64). The app includes .NET and
 
 - The app asks before moving or deleting files. When moving a game, it copies and verifies the data before deleting the original. Back up important files first.
 - Fast NTFS scans and changes in protected locations may require administrator rights. With automatic scanning enabled, the app measures sizes on first use and at startup after 24 hours have elapsed since the last measurement. It defers automatic scans when Windows reports a full-screen app or presentation.
-- The app does not send usage statistics or file lists to the developer. The Steam update center reads local Steam records. The app contacts GitHub for updates, sends your search term to Steam when you look up a game, and downloads up to about 100 MB from Cloudflare when you start a speed test.
+- The app never sends your game or file lists, PC name or user name to the developer. The Steam update center reads local Steam records.
+- To count active users, the app sends only a random ID and the app version once a day (turn off in Settings › General). Feedback is sent only when you press Send.
+- The app contacts GitHub for updates, sends your search term to Steam when you look up a game, and downloads up to about 100 MB from Cloudflare when you start a speed test.
+- See the [privacy policy](PRIVACY.md) for details.
 
 ### Feedback
 
