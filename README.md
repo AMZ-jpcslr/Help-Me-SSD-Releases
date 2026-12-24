@@ -6,6 +6,8 @@
 
 Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量順に表示する無料の Windows アプリです。新作のインストールや Steam の更新に **あと何 GB 必要か**、**どのゲームを移せば足りるか** がわかります。
 
+**掲載**: [窓の杜「ダイジェストニュース」（2026 年 12 月 22 日）](https://forest.watch.impress.co.jp/docs/digest/2167108.html)で紹介されました。
+
 <p align="center">
   <a href="https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi"><img src="images/download-button.svg" width="420" alt="無料ダウンロード / Download for Windows 10 and 11 (x64, MSI)"></a><br>
   <a href="https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi"><strong>Windows 10 / 11（x64）用の最新版をダウンロード</strong></a> · <a href="https://apps.microsoft.com/detail/9PB1KW0LR6QL"><strong>Microsoft Store から入手</strong></a><br>
@@ -183,6 +185,8 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 ## English
 
 **Will your next game fit?** Help Me SSD is a free Windows app for PC gamers. See which games take up the most space across launchers and find out what you could move to another drive before uninstalling anything.
+
+**In the press:** included in the [December 22, 2026 news digest](https://forest.watch.impress.co.jp/docs/digest/2167108.html) of Mado no Mori (窓の杜), a Japanese software news site (in Japanese).
 
 **[Download for Windows 10 / 11 (x64, MSI)](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi)** · **[Get it from Microsoft Store](https://apps.microsoft.com/detail/9PB1KW0LR6QL)** · [Which version to choose, and SmartScreen](#install) · [Release notes](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases)
 
