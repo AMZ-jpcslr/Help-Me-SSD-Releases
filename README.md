@@ -1,6 +1,6 @@
 # Help Me SSD
 
-[English](#english) · [v0.10 の新機能](#v010-の新機能) · [インストール](#インストール) · [更新履歴](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases)
+[English](#english) · [v0.11 の新機能](#v011-の新機能) · [インストール](#インストール) · [更新履歴](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases)
 
 **次のゲーム、今の空き容量で入る？**
 
@@ -23,8 +23,8 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 たとえば、**100 GB の新作を入れたいのに、空きは 60 GB**。そんなときは、次の手順で整理の候補を探せます。
 
 1. ゲームの一覧が表示されたら、**「ツール」→「新作を入れるには？」** で必要な容量を入力します。わからなければ Steam ストアで検索できます。
-2. **インストール先のドライブを選びます。** 不足分と、移動やアンインストールの候補が表示されます。最近遊んだゲームは自動選択されません。
-3. **移動だけで空きが足りるか**を確認します。候補を見るだけでゲームが移動・削除されることはありません。
+2. **インストール先のドライブを選びます。** 不足分と、圧縮・移動・アンインストールの候補が表示されます。最近遊んだゲームは、移動やアンインストールの候補として自動選択されません。
+3. **圧縮や移動だけで足りるか、どのゲームを消せば足りるか**を確認し、選んだプランをまとめて実行します。候補を見るだけで、ゲームが圧縮・移動・削除されることはありません。
 
 <details>
 <summary>片付けプラン・ドライブ移動・圧縮の画面を見る</summary>
@@ -42,7 +42,28 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 
 </details>
 
-## v0.10 の新機能
+## v0.11 の新機能
+
+### どのゲームを片付けるか決めたら、あとはまとめて
+
+**「ツール」→「新作を入れるには？」** で選んだプランを、**まとめて実行**できるようになりました。圧縮、移動、アンインストールの順に進み、アンインストールは 1 本ずつ確認します。
+
+プランには**圧縮**も入るようになりました。圧縮や移動で足りるなら消さない案を、足りなければ消すゲームも挙げます。
+
+### 使っていない DLC だけ外せる？
+
+**「ツール」→「外せる DLC を探す（Steam）」** で、Steam のゲームから外せる DLC と、その容量を一覧で見られます。外す操作は Steam の画面で行います。購入した権利はなくならず、Steam からいつでも入れ直せます。
+
+### もう少しだけ空けたいとき
+
+- **「ツール」→「何も消さずに空ける」**（Ctrl+E）　ゲームを 1 本も消さずに、キャッシュの掃除とゲームの圧縮をまとめて行います。掃除したキャッシュやログはごみ箱に入らず、完全に削除されます。空く量には限りがあるので、ゲームを選ぶ前後の足しに使ってください。
+- **圧縮の方式を自動で選択**　ファイルごとに合った方式を選びます。
+- **「掃除」タブ**　制作ソフト・開発ツール・ブラウザーのキャッシュも消せるようになりました。
+
+[v0.11.0 のリリースノート](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/tag/v0.11.0)
+
+<details>
+<summary>v0.10 で加わった機能</summary>
 
 ### ゲームを消しても、まだ空きが足りない？（v0.10.1）
 
@@ -69,6 +90,8 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 - ホームに、この 1 週間に Help Me SSD を使った人の数を表示します。ご意見は **「ツール」→「応援・ご意見」** から送れます。
 
 [v0.10.1 のリリースノート](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/tag/v0.10.1) · [v0.10.0 のリリースノート](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/tag/v0.10.0)
+
+</details>
 
 ## 毎日の確認に使える機能
 
@@ -192,9 +215,19 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 
 ### Make room for a new game
 
-Have 60 GB free and want to install a 100 GB game? Open **Tools → Make room for a new game**. Enter the size or look it up on the Steam Store, then pick a drive. The planner shows the shortfall and suggests games to move or uninstall. It leaves recently played games out of the automatic selection. You can compare options without changing any files.
+Have 60 GB free and want to install a 100 GB game? Open **Tools → Make room for a new game**. Enter the size or look it up on the Steam Store, then pick a drive. The planner shows the shortfall and suggests games to compress, move or uninstall. It never automatically selects recently played games for moving or uninstalling. Compare the options without changing any files, then run the plan you choose in one go.
 
-### What's new in v0.10
+### What's new in v0.11
+
+- **Run the whole plan in one go.** Under **Tools → Make room for a new game**, the plan you choose compresses, then moves, then uninstalls, and you confirm each uninstall.
+- **Plans can include compression.** If compressing or moving is enough, nothing gets uninstalled. If it isn't, you'll see which games to remove.
+- **Drop just the DLC.** **Tools → Find removable DLC (Steam)** shows which Steam DLC you can remove and how much space each one takes. You remove it in Steam, and you can reinstall it anytime.
+- **Free up space without deleting anything** (**Tools**, or Ctrl+E). Clean caches and compress games in one go. No games are removed, but cleaned caches and logs are deleted permanently, not sent to the Recycle Bin. This only goes so far, so think of it as a little extra room on top of choosing what to uninstall.
+- **Automatic compression method.** Compression can pick the best method for each file.
+- **More to clean up.** The **Cleanup** tab can now clear caches from creative apps, developer tools and browsers.
+
+<details>
+<summary>Added in v0.10</summary>
 
 **v0.10.1**
 
@@ -209,6 +242,8 @@ Have 60 GB free and want to install a 100 GB game? Open **Tools → Make room fo
 - **Recording space** shows where recordings from Xbox Game Bar, NVIDIA, OBS, Steam and others are saved and how much space they use.
 
 Each game also shows playtime for the last 7 days, regular scans without administrator rights are much faster, and Home shows how many people used the app in the last week.
+
+</details>
 
 ### Everyday checks
 
