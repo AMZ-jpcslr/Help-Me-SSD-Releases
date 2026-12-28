@@ -1,6 +1,6 @@
 # Help Me SSD
 
-[English](#english) · [v0.11 の新機能](#v011-の新機能) · [インストール](#インストール) · [更新履歴](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases)
+[English](#english) · [v1.0 の新機能](#v10-の新機能) · [インストール](#インストール) · [更新履歴](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases)
 
 **次のゲーム、今の空き容量で入る？**
 
@@ -42,7 +42,32 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 
 </details>
 
-## v0.11 の新機能
+## v1.0 の新機能
+
+### ドライブが「箱」に見える
+
+- ドライブを箱の絵で表示します。中身の高さは使用率と同じで、いっぱいに近づくとふたが閉まらなくなります。
+- **長く遊んでいないゲームにはホコリが積もります。** プレイ記録のないゲームには積もりません。
+- **「フォルダー」「大きいファイル」「掃除」「ゲーム以外」** の各タブで、見ているものがドライブのどれだけを占めるかを図で見られます。
+
+### 新作が入るか、箱に詰めて試す
+
+**「ツール」→「新作を入れるには？」** で、新作が箱に入るかどうかを、ゲームを出したり圧縮したりして試せます。試している間は何も変わらず、実際に消す・移す前にはこれまでどおり確認します。
+
+### 消したくないゲームは「残す」
+
+ゲームを選び、右側の一番下の **「残す」** を押すと、そのゲームは消す候補や、空きを作るために移す候補に出なくなります。圧縮は、遊べるまま小さくなるので引き続き提案することがあります。
+
+### そのほか
+
+- スキャン・圧縮・アンインストール・掃除に動きが付きました。**「設定」→「見た目」→「演出」** で、動かさないことも、なしにすることもできます。全画面のゲーム中は動きません。
+- 前回のスキャン結果をすぐに表示し、新しい結果は裏で用意します。
+- 最初に開いたときに、短いアニメーションが一度だけ流れます。クリックで飛ばせます。
+
+[v1.0.0 のリリースノート](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/tag/v1.0.0)
+
+<details>
+<summary>v0.11 で加わった機能</summary>
 
 ### どのゲームを片付けるか決めたら、あとはまとめて
 
@@ -61,6 +86,8 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 - **「掃除」タブ**　制作ソフト・開発ツール・ブラウザーのキャッシュも消せるようになりました。
 
 [v0.11.0 のリリースノート](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/tag/v0.11.0)
+
+</details>
 
 <details>
 <summary>v0.10 で加わった機能</summary>
@@ -217,7 +244,17 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 
 Have 60 GB free and want to install a 100 GB game? Open **Tools → Make room for a new game**. Enter the size or look it up on the Steam Store, then pick a drive. The planner shows the shortfall and suggests games to compress, move or uninstall. It never automatically selects recently played games for moving or uninstalling. Compare the options without changing any files, then run the plan you choose in one go.
 
-### What's new in v0.11
+### What's new in v1.0
+
+- **Your drives are now boxes.** The fill level matches how full the drive is, and the lid stops closing as it fills up. Games you haven't played in a long time gather dust; games with no play record stay clean.
+- **Try the new game in the box.** Under **Tools → Make room for a new game**, take games out or compress them to see whether the new one fits. Nothing changes while you try, and you still confirm before anything is uninstalled or moved.
+- **Keep the games you love.** Select a game and click **Keep** at the bottom right. It won't be suggested for uninstalling, or for moving to make room. Compression may still be suggested, since the game stays playable.
+- **See the share at a glance.** The **Folder**, **Large files**, **Cleanup** and **Not games** tabs show how much of the drive the selected item takes up.
+- **A livelier app.** Scanning, compressing, uninstalling and cleaning up are animated, and a short intro plays once (click to skip). Calm the effects down or turn them off under **Settings → Appearance → Effects**. Nothing moves while a full-screen game is running.
+- **Less waiting.** Results from your last scan appear right away while new ones are prepared in the background.
+
+<details>
+<summary>Added in v0.11</summary>
 
 - **Run the whole plan in one go.** Under **Tools → Make room for a new game**, the plan you choose compresses, then moves, then uninstalls, and you confirm each uninstall.
 - **Plans can include compression.** If compressing or moving is enough, nothing gets uninstalled. If it isn't, you'll see which games to remove.
@@ -225,6 +262,8 @@ Have 60 GB free and want to install a 100 GB game? Open **Tools → Make room fo
 - **Free up space without deleting anything** (**Tools**, or Ctrl+E). Clean caches and compress games in one go. No games are removed, but cleaned caches and logs are deleted permanently, not sent to the Recycle Bin. This only goes so far, so think of it as a little extra room on top of choosing what to uninstall.
 - **Automatic compression method.** Compression can pick the best method for each file.
 - **More to clean up.** The **Cleanup** tab can now clear caches from creative apps, developer tools and browsers.
+
+</details>
 
 <details>
 <summary>Added in v0.10</summary>
