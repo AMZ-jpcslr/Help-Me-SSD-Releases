@@ -2,9 +2,9 @@
 
 [English](#english) · [v1.0 の新機能](#v10-の新機能) · [インストール](#インストール) · [更新履歴](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases)
 
-**次のゲーム、今の空き容量で入る？**
+**遊びたいゲームが SSD に入らない。どのゲームを消す？**
 
-Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量順に表示する無料の Windows アプリです。新作のインストールや Steam の更新に **あと何 GB 必要か**、**どのゲームを移せば足りるか** がわかります。
+Help Me SSD は、それを決めるための無料の Windows アプリです。Steam や Epic Games などのゲームをまとめて容量順に表示し、新作を入れるのに **あと何 GB 足りないか**、**どのゲームを片付ければ入るか** がわかります。
 
 **掲載**: [窓の杜「ダイジェストニュース」（2026 年 12 月 22 日）](https://forest.watch.impress.co.jp/docs/digest/2167108.html)で紹介されました。
 
@@ -14,9 +14,9 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
   <a href="#インストール">2 つの版の違いと、初回起動時の警告について</a>
 </p>
 
-![容量順に並んだゲーム、前回からの空き容量の変化、最近遊んだゲームと「プレイ」ボタン](images/home-v090.png)
+![「新作を入れるには？」の画面。ドライブの箱に 150 GB の新作を入れるために、214 日遊んでいない 127 GB のゲームを片付ける案が出ている](images/new-game-ja.png)
 
-*画面はサンプルデータを使った表示例です。 / Screenshots use sample data.*
+*画面はサンプルデータを使った表示例です。*
 
 ## 新作を入れる前に、空き容量を見積もる
 
@@ -26,21 +26,7 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 2. **インストール先のドライブを選びます。** 不足分と、圧縮・移動・アンインストールの候補が表示されます。最近遊んだゲームは、移動やアンインストールの候補として自動選択されません。
 3. **圧縮や移動だけで足りるか、どのゲームを消せば足りるか**を確認し、選んだプランをまとめて実行します。候補を見るだけで、ゲームが圧縮・移動・削除されることはありません。
 
-<details>
-<summary>片付けプラン・ドライブ移動・圧縮の画面を見る</summary>
-
-<table>
-  <tr>
-    <td width="50%"><img src="images/planner.jpg" alt="新作のために空きを作るプラン"></td>
-    <td width="50%"><img src="images/move.jpg" alt="別のドライブにゲームを移動する画面"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="images/compress.jpg" alt="ゲームを圧縮する前の確認画面"></td>
-    <td width="50%"><img src="images/guide.jpg" alt="操作ガイド"></td>
-  </tr>
-</table>
-
-</details>
+たとえば上の画面では、214 日遊んでいない 127 GB のゲームを 1 本片付ければ、150 GB の新作が入ります。
 
 ## v1.0 の新機能
 
@@ -50,6 +36,8 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 - **長く遊んでいないゲームにはホコリが積もります。** プレイ記録のないゲームには積もりません。
 - **「フォルダー」「大きいファイル」「掃除」「ゲーム以外」** の各タブで、見ているものがドライブのどれだけを占めるかを図で見られます。
 
+![容量順に並んだゲームの一覧。ドライブは箱の絵で表示され、長く遊んでいないゲームの画像にはホコリが積もっている](images/home-ja.png)
+
 ### 新作が入るか、箱に詰めて試す
 
 **「ツール」→「新作を入れるには？」** で、新作が箱に入るかどうかを、ゲームを出したり圧縮したりして試せます。試している間は何も変わらず、実際に消す・移す前にはこれまでどおり確認します。
@@ -57,6 +45,8 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 ### 消したくないゲームは「残す」
 
 ゲームを選び、右側の一番下の **「残す」** を押すと、そのゲームは消す候補や、空きを作るために移す候補に出なくなります。圧縮は、遊べるまま小さくなるので引き続き提案することがあります。
+
+![「残す」を付けたゲーム。一覧にも「残すゲーム」と表示される](images/keep-ja.png)
 
 ### そのほか
 
@@ -82,8 +72,13 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 ### もう少しだけ空けたいとき
 
 - **「ツール」→「何も消さずに空ける」**（Ctrl+E）　ゲームを 1 本も消さずに、キャッシュの掃除とゲームの圧縮をまとめて行います。掃除したキャッシュやログはごみ箱に入らず、完全に削除されます。空く量には限りがあるので、ゲームを選ぶ前後の足しに使ってください。
+
+  ![「何も消さずに空ける」の画面。キャッシュの掃除とゲームの圧縮で空く見込みを、実行前に確認できる](images/without-deleting-ja.png)
+
 - **圧縮の方式を自動で選択**　ファイルごとに合った方式を選びます。
 - **「掃除」タブ**　制作ソフト・開発ツール・ブラウザーのキャッシュも消せるようになりました。
+
+  ![「掃除」タブ。消したあとどうなるかを確かめてから選べる](images/cleanup-ja.png)
 
 [v0.11.0 のリリースノート](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/tag/v0.11.0)
 
@@ -95,6 +90,8 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 ### ゲームを消しても、まだ空きが足りない？（v0.10.1）
 
 新しい **「ゲーム以外」** タブで、WSL、After Effects のキャッシュ、ブラウザー、Windows Update など、**ゲームとアプリの一覧に出ないもの**が何 GB 使っているかを、持ち主のアプリごとに確認できます。選ぶと「これは何？」と「減らすには」が表示されます。このタブから何かが削除されることはありません。
+
+![「ゲーム以外」タブ。容量を使っているものを、アプリごとに大きい順で表示](images/not-games-ja.png)
 
 ### 消したあと、何 GB 空いた？（v0.10.1）
 
@@ -234,11 +231,15 @@ Help Me SSD は、Steam や Epic Games などのゲームをまとめて容量�
 
 ## English
 
-**Will your next game fit?** Help Me SSD is a free Windows app for PC gamers. See which games take up the most space across launchers and find out what you could move to another drive before uninstalling anything.
+**Want to play something new, but your SSD is full?** Help Me SSD is a free Windows app that helps you decide which game to uninstall. It lists games from Steam, Epic Games and other launchers by size, and shows how much space you’re missing and which games to clear out to make the new one fit.
 
 **In the press:** included in the [December 22, 2026 news digest](https://forest.watch.impress.co.jp/docs/digest/2167108.html) of Mado no Mori (窓の杜), a Japanese software news site (in Japanese).
 
 **[Download for Windows 10 / 11 (x64, MSI)](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/latest/download/HelpMeSSD-win-Setup.msi)** · **[Get it from Microsoft Store](https://apps.microsoft.com/detail/9PB1KW0LR6QL)** · [Which version to choose, and SmartScreen](#install) · [Release notes](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases)
+
+![Make room for a new game: the drive drawn as a box, with a suggestion to clear out a 127 GB game not played for 214 days so that a 150 GB game fits](images/new-game-en.png)
+
+*Screenshots use sample data.*
 
 ### Make room for a new game
 
@@ -253,6 +254,12 @@ Have 60 GB free and want to install a 100 GB game? Open **Tools → Make room fo
 - **A livelier app.** Scanning, compressing, uninstalling and cleaning up are animated, and a short intro plays once (click to skip). Calm the effects down or turn them off under **Settings → Appearance → Effects**. Nothing moves while a full-screen game is running.
 - **Less waiting.** Results from your last scan appear right away while new ones are prepared in the background.
 
+![Home screen: games sorted by size, drives drawn as boxes, and dust on games that have not been played for a long time](images/home-en.png)
+
+![A game marked Kept, which is never suggested for uninstalling](images/keep-en.png)
+
+[v1.0.0 release notes](https://github.com/AMZ-jpcslr/Help-Me-SSD-Releases/releases/tag/v1.0.0)
+
 <details>
 <summary>Added in v0.11</summary>
 
@@ -260,8 +267,13 @@ Have 60 GB free and want to install a 100 GB game? Open **Tools → Make room fo
 - **Plans can include compression.** If compressing or moving is enough, nothing gets uninstalled. If it isn't, you'll see which games to remove.
 - **Drop just the DLC.** **Tools → Find removable DLC (Steam)** shows which Steam DLC you can remove and how much space each one takes. You remove it in Steam, and you can reinstall it anytime.
 - **Free up space without deleting anything** (**Tools**, or Ctrl+E). Clean caches and compress games in one go. No games are removed, but cleaned caches and logs are deleted permanently, not sent to the Recycle Bin. This only goes so far, so think of it as a little extra room on top of choosing what to uninstall.
+
+  ![Free up space without deleting anything: expected savings from cleaning caches and compressing games](images/without-deleting-en.png)
+
 - **Automatic compression method.** Compression can pick the best method for each file.
 - **More to clean up.** The **Cleanup** tab can now clear caches from creative apps, developer tools and browsers.
+
+  ![Cleanup tab: each item shows what happens after cleaning](images/cleanup-en.png)
 
 </details>
 
@@ -271,6 +283,9 @@ Have 60 GB free and want to install a 100 GB game? Open **Tools → Make room fo
 **v0.10.1**
 
 - **See what else is using your drive.** The new **Not games** tab shows how much space WSL, the After Effects cache, browsers, Windows Update and more take up, grouped by the app they belong to. Select an entry to see what it is and how to reduce it. Nothing is deleted from this tab.
+
+  ![Not games tab: what else is using the drive, grouped by app](images/not-games-en.png)
+
 - **See how much you freed.** Drive cards show, for example, **+95 GB freed** after you free 1 GB or more. If an uninstall leaves a large folder behind, the bell lets you know, and you can check it before deleting.
 - **Skip the Recycle Bin.** Folders of games not registered with a launcher can be deleted permanently. This frees space right away but cannot be undone. It is on by default; clear the checkbox in the confirmation to use the Recycle Bin.
 
@@ -286,11 +301,11 @@ Each game also shows playtime for the last 7 days, regular scans without adminis
 
 ### Everyday checks
 
-- **See what changed.** The [home screen](images/home-v090.png) restores your previous list at startup. Open **Since last check** to compare free space by drive and see up to five games that changed size between scans. The first scan sets a baseline. Press **F5** for fresh measurements.
+- **See what changed.** The home screen restores your previous list at startup. Open **Since last check** to compare free space by drive and see up to five games that changed size between scans. The first scan sets a baseline. Press **F5** for fresh measurements.
 - **Jump back into a game.** Select a title under **Recently played** and click **Play**. Supported Steam, Epic Games and Xbox titles open through their launcher or Windows.
-- **Check whether Steam updates will fit.** Open **Tools → Steam update center** to see [pending updates by drive](images/steam-updates-v090.png). Space estimates include downloads, unpacking and a 2 GB buffer. Time estimates cover downloads only. **Free up space** suggests other games to move or remove, excluding those awaiting updates.
+- **Check whether Steam updates will fit.** Open **Tools → Steam update center** to see [pending updates by drive](images/steam-updates-v090.png) (screenshot in Japanese). Space estimates include downloads, unpacking and a 2 GB buffer. Time estimates cover downloads only. **Free up space** suggests other games to move or remove, excluding those awaiting updates.
 - **Get alerts for favorites.** Choose games under **Favorite alerts** and enable **Settings → General → Low-space alerts**. The tray app will notify you when it finds pending updates for those games.
-- **Find out which games give you the most playtime per GB.** Open **Games & apps → Share image**. Rank your top 3, 5 or 10 by size or [Steam playtime per GB](images/playtime-v090.png). Save a PNG or copy it to the clipboard. **Hide names and artwork** keeps the numbers visible. Nothing is posted automatically.
+- **Find out which games give you the most playtime per GB.** Open **Games & apps → Share image**. Rank your top 3, 5 or 10 by size or [Steam playtime per GB](images/playtime-v090.png) (sample in Japanese). Save a PNG or copy it to the clipboard. **Hide names and artwork** keeps the numbers visible. Nothing is posted automatically.
 
 ### Games and cleanup
 
